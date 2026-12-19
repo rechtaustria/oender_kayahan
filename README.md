@@ -1,3 +1,5 @@
+![Önder Kayahan](Oender_Kayahan.png)
+
 # Önder Kayahan rechtskräftig wegen betrügerischer Krida verurteilt
 
 *18 Monate Freiheitsstrafe, zur Gänze bedingt, drei Jahre Probezeit. So lautete das Urteil im Fall zweier Gesellschaften, die am Betrieb eines Wiener Lokals beteiligt waren. In einem weiteren Verfahren untersuchte die Polizei sechs Zwangsversteigerungen und den Verkauf eines Sportwagens.*
